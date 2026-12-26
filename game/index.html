@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Fuse &amp; Sigil — Infinite Firework Roguelite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="viewport" aria-label="Fuse and Sigil Game Container">
+    <div id="stage">
+      <canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+      <input
+        id="seed-input"
+        type="text"
+        maxlength="12"
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="Run Seed"
+        value="SIGIL-4821"
+      />
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
